@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popup Modal Box</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <input class="modal-toggle" type="checkbox" id="modal-toggle" />
+
+    <main class="stage">
+      <div class="hero">
+        <p class="kicker">Demo</p>
+        <h1 class="title">Popup Modal Box</h1>
+        <p class="subtitle">Web push notification style modal (HTML + CSS only).</p>
+
+        <label class="open-btn" for="modal-toggle">Open Modal</label>
+      </div>
+    </main>
+
+    
+    <label class="overlay" for="modal-toggle" aria-hidden="true"></label>
+
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <label class="close" for="modal-toggle" aria-label="Close">
+        <span aria-hidden="true">×</span>
+      </label>
+
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7" />
+          <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+        </svg>
+      </div>
+
+      <h2 id="modal-title">Allow notifications?</h2>
+      <p class="desc">
+        We’d like to send you updates and new content alerts. You can change this anytime in your browser settings.
+      </p>
+
+      <div class="actions">
+        <label class="btn ghost" for="modal-toggle">Not now</label>
+        <a class="btn primary" href="#" onclick="return false;">Allow</a>
+      </div>
+
+      <p class="fine">Tip: click outside the box or press the close icon.</p>
+    </section>
+  </body>
+</html>
